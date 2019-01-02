@@ -1,7 +1,7 @@
 **Container erstellen**
 
 Aufruf des navcontainerhelper-Befehls "new-navcontainer" um einen neuen Container zu erstellen.
-Die möglichen Parameter sind auf der GitHub Seite des [NavContainerHelper-Repositorys](https://github.com/Microsoft/navcontainerhelper)zu finden.
+Die möglichen Parameter sind auf der GitHub Seite des [NavContainerHelper-Repositorys](https://github.com/Microsoft/navcontainerhelper) zu finden.
 
 Dieser Befehl führt eine Reihe von Schritten aus, die an einem Beispiel erläutert werden.
 ________________________________________________________________________________________________________________________________________
