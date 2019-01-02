@@ -1,1 +1,1 @@
-Welcome to the Docker wiki!
+Startseite des Wikis zum Dockerleitfaden.
