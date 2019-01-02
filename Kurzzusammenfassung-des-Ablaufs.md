@@ -43,7 +43,7 @@ Erstellen des Containers und Installation der benötigten Komponenten.
 
 **Schritt 6:**
 Starten des lokalen SQL-Servers und des Internet Information Servers.
-
+![Teil1 des Containererstellvorganges](https://github.com/Alexander-Gepp/Docker/blob/master/Ablauf%20Teil%201.png)
 **Schritt 7:**
 Kopieren der Dateien in den Container.
 
@@ -55,6 +55,7 @@ Ausgabe der Verbindungsdaten zum Container
 
 **Schritt 10:**
 Erstellen der mit dem Parameter "shortcuts" geforderten Verknüpfungen auf dem Desktop
+![Teil2 des Containererstellvorganges](https://github.com/Alexander-Gepp/Docker/blob/master/Ablauf%20Teil%202.png)
 ________________________________________________________________________________________________________________________
 # 3. Anwendung
 
