@@ -4,3 +4,4 @@ Das Programm ist auf der [Docker-Webseite](https://hub.docker.com/editions/commu
 Nach der Installation ist noch zu kontrollieren ob Docker auf Windows oder Linux Container eingestellt ist und dieses auf Windows-Container umzustellen, da diese für dieses Projekt verwendet werden. 
 
 Dies geschieht durch Rechtsklick des Dockersymbols in der Taskleiste und Auswahl von "switch to Windows containers…"
+![Dockermenü](https://github.com/Alexander-Gepp/Docker/blob/master/Docker%20switch.png)
