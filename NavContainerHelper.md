@@ -1,4 +1,4 @@
-ist ein PowerShell-Modul welches die Arbeit mit den NAV-Containern vereinfacht.
+Dies ist ein PowerShell-Modul welches die Arbeit mit den NAV-Containern vereinfacht.
 
 
 Es kann aus der PowerShellGallery geladen und mit dem Befehl
